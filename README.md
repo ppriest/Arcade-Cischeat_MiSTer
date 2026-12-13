@@ -26,6 +26,9 @@ A MiSTer FPGA core for Jaleco's Cisco Heat driving-game hardware and its relativ
 
 ## History
 
+**20261212**
+* MiSTer framework (`sys/`) updated to the current template: `hps_io`'s analog triggers and optional force feedback, the triple-buffered `arcade_video` fix, registered analog audio pins. No core changes. Fitter seed 2 (seed 1 missed `clk_sys` setup by 0.003 ns)
+
 **20261101**
 * First release
 * Based on MAME, but the sprite zooming uses a single accululator across tiles to avoid seams and be more like the hw presumably works
